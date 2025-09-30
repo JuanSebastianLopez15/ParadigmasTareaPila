@@ -6,7 +6,7 @@ package autonoma.paradigmastareas.models;
 
 /**
  *
- * @author Asus
+ * @author Juan Sebastian Lopez G
  */
 public class Nodo<T>{
     T dato;

@@ -6,27 +6,27 @@ package autonoma.paradigmastareas.models;
 
 /**
  *
- * @author Asus
+ * @author Juan Sebastian Lopez G
  */
 public class MiPila <T>{
-    private Nodo<T> tope;
+    private Nodo<T> nodoActualPila;
 
     public MiPila() {
-        this.tope = null;
+        this.nodoActualPila = null;
     }
 
     public void push(T elemento) {
         Nodo<T> nuevo = new Nodo<>(elemento);
-        nuevo.siguiente = tope;
-        tope = nuevo;
+        nuevo.siguiente = nodoActualPila;
+        nodoActualPila = nuevo;
     }
 
     public T pop() {
         if (isEmpty()) {
             return null;
         }
-        T dato = tope.dato;
-        tope = tope.siguiente;
+        T dato = nodoActualPila.dato;
+        nodoActualPila = nodoActualPila.siguiente;
         return dato;
     }
 
@@ -34,10 +34,10 @@ public class MiPila <T>{
         if (isEmpty()) {
             return null;
         }
-        return tope.dato;
+        return nodoActualPila.dato;
     }
 
     public boolean isEmpty() {
-        return tope == null;
+        return nodoActualPila == null;
     }
 }
